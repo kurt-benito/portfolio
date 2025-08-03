@@ -1,0 +1,181 @@
+body {
+    color: white;
+    background-color: #0F0F0F;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+section {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+    box-sizing: border-box;
+    transition: opacity 1s ease-in-out;
+}
+
+
+.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+nav {
+    position: relative;
+    z-index: 10;
+    background: black;
+    padding: 1rem;
+}
+
+.tabs {
+    list-style-type: none;
+    background-color: #000000;
+    display: flex;
+    gap: 2rem;
+    padding: 0;
+    margin: 0;
+    justify-content: flex-end;
+}
+
+
+.tabs li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.intro {
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 10px 200px 200px 10px;
+    font-size: 30px;
+}
+
+.about-content {
+    padding: 20px 200px 200px 10px;
+    width: 100%;
+    color: white;
+    font-size: 20px;
+}
+
+.projects-content {
+    text-align: center;
+    width: 100%;
+    font-size: 20px;
+}
+
+.contact-email {
+    position: absolute;
+    text-align: center;
+    top: 45%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    margin-left: 100px;
+    margin-right: 900px;
+    border-radius: 20px;
+    border: 2px solid #FF5733;
+    color: #FF5733;
+    font-size: 20px;
+    padding: 20px;
+
+}
+
+.contact-content {
+    position: absolute;
+    text-align: center;
+    top: 25%;
+    left: 47.4%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    font-size: 20px;
+}
+
+.contact-phone {
+    position: absolute;
+    text-align: center;
+    top: 110%;
+    left: 57%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    font-size: 15px;
+}
+
+.tabs li a.active {
+    background-color: #FF5733;
+    color: white;
+    border-radius: 5px;
+}
+
+.highlight {
+    color: #DC5F00;
+}
+
+.stars-html {
+    color: #FFD700;
+    font-size: 1.5rem;
+    position: absolute;
+    top: 31%;
+    left: 12%;
+    transform: translate(-50%, -50%);
+}
+
+.stars-css {
+    color: #FFD700;
+    font-size: 1.5rem;
+    position: absolute;
+    top: 45%;
+    left: 10.5%;
+    transform: translate(-50%, -50%);
+}
+
+.stars-vs {
+    color: #FFD700;
+    font-size: 1.5rem;
+    position: absolute;
+    top: 60%;
+    left: 10.5%;
+    transform: translate(-50%, -50%);
+}
+
+.stars-cplus {
+    color: #FFD700;
+    font-size: 1.5rem;
+    position: absolute;
+    top: 74%;
+    left: 12%;
+    transform: translate(-50%, -50%);
+}
+
+.stars-canva {
+    color: #FFD700;
+    font-size: 1.5rem;
+    position: absolute;
+    top: 89%;
+    left: 12%;
+    transform: translate(-50%, -50%);
+}
+
+.stars-figma {
+    color: #FFD700;
+    font-size: 1.5rem;
+    position: absolute;
+    top: 106%;
+    left: 12%;
+    transform: translate(-50%, -50%);
+}
+
+.design {
+    position: absolute;
+    top: 16px;
+    left: 10px;
+    font-size: 1rem;
+    color: #FF5733;
+}
